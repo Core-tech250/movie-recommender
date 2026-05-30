@@ -1,0 +1,4 @@
+﻿similarity.pkl
+*.zip
+__pycache__/
+.streamlit/
